@@ -61,7 +61,7 @@ Externe Empfänger: KEINE
 Hauptforderung: {{hauptforderung_eur}}
 Eingegangene Teilzahlungen: {{zahlungen_eur}}
 Offen: {{rest_eur}}
-Verbraucher-Erfolgsprovision: 0 EUR bei Forderung bis 100 EUR; bei Forderung über 100 EUR 10 % des tatsächlich eingezogenen Hauptforderungsbetrags (geplantes Modell; Vertrags- und Rechtsprüfung vorbehalten).
+Verbraucherkosten: 0 EUR bei jeder Forderungshöhe, keine Erfolgsprovision; 100 % des tatsächlich eingezogenen Hauptforderungsbetrags werden ausgezahlt (geplantes Modell; Vertrags- und Rechtsprüfung vorbehalten).
 Gesetzlich ersatzfähige Inkassokosten: {{nur_nach_juristischer_pruefung}}
 Anrechnung / Doppelvergütung: {{juristische_pruefung}}
 Erwarteter Umsatz ist kein gebuchter Umsatz.
