@@ -15,7 +15,7 @@
 
 - [RVG § 13](https://www.gesetze-im-internet.de/rvg/__13.html), [RVG Anlage 1 Nr. 2300/2301](https://www.gesetze-im-internet.de/rvg/anlage_1.html), [Anlage 2](https://www.gesetze-im-internet.de/rvg/anlage_2.html): gesetzliche Wertgebühren und Vergütungsverzeichnis. 2300 enthält besondere Obergrenzen für unbestrittene Inkassoforderungen und einfache Fälle. Anwendbarkeit und Erstattungsfähigkeit sind gesondert zu prüfen.
 - [BGB § 286](https://www.gesetze-im-internet.de/bgb/__286.html), [§ 288](https://www.gesetze-im-internet.de/bgb/__288.html): Verzug, Verzugszinsen und Schadensersatz; keine Inkassonebenkosten ohne gesicherte Voraussetzungen.
-- **Forderbar-Testtarif:** Forderung ≤ 100 EUR: 0 EUR Verbraucher-Erfolgshonorar; Forderung > 100 EUR: 10 % des tatsächlich eingezogenen Hauptforderungsbetrags. Vertragliche Ausgestaltung, Transparenz, Umsatzsteuer und Vereinbarkeit mit RDG vor Livebetrieb prüfen. Keine automatische Addition von RVG-Kosten und Erfolgshonorar.
+- **Forderbar-Testtarif:** 0 EUR Verbraucherkosten für jede Forderungshöhe, 100 % des tatsächlich eingezogenen Hauptforderungsbetrags. Vertragliche Ausgestaltung, Transparenz, Umsatzsteuer und Vereinbarkeit mit RDG vor Livebetrieb prüfen. Keine automatische Addition von RVG-Kosten und Erfolgshonorar.
 
 ## 3. Anspruchsprüfung und Verbraucherschutz
 

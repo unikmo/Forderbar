@@ -1,0 +1,9 @@
+# Zero-fee positioning — release gates (25 December 2026)
+
+The new consumer proposition: no fee, no deduction, no advance or commission at any amount, even if recovery fails. Every cent actually recovered on the principal belongs to the consumer. Example: EUR 200 collected on principal → EUR 200 payout; partial EUR 80 → EUR 80 payout; no amount collected → no fee. Do not guarantee successful recovery or conflate principal with cost reimbursement.
+
+The intended revenue source is legally recoverable costs actually paid by the debtor, **not** a guaranteed fee on every accepted file. Counsel must validate the legal cost-recovery model, RDG registration/insurance, debtor default and statutory costs, the proper payment allocation/settlement structure, and the economics of failed cases before this is sold as an operating service. See RDG §§ 2, 10, 13b–13f and BGB §§ 280, 286, 367. Court actions are excluded from the free out-of-court offer.
+
+The public site remains a clearly marked non-live preview. The CTA opens the local-only synthetic questionnaire. There is no claim acceptance, transmission or authorization. Existing real-case kill switches remain off. The legal text is a draft, not counsel-approved terms. Do not expose private case details or activate external email/payment actions.
+
+Legacy preview administration/financial fields and historical draft SQL use old commissions. Preserve legacy data; do not apply migrations or use the old figures for new cases. Implement fresh versioned fee/payout logic and a legally reviewed zero-fee mandate, with separate cost recovery and ledger entries, on the approved Host Europe stack. Reconcile cases and verify zero fees across new cases, partial receipts, cancellation and failed claims. Do not merge if it will trigger a non-Host-Europe deployment. Host Europe only; no new Vercel or Supabase resources.

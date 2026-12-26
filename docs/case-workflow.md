@@ -42,4 +42,4 @@ Authentication, server-side authorization and case isolation; encrypted files; r
 
 ## Design and communication
 
-Brand: **Forderbar**, cream, forest green, orange (no red). Main hook near logo: 0 € up to 100 €, 10% above on success, subject to legal validation. Plain German, empathetic, no misleading claims of recovery, endorsements or testimonials. Clearly label the current static prototype.
+Brand: **Forderbar**, cream, forest green, orange (no red). Main hook near logo: 0 € consumer fees at every claim amount, 100% of recovered principal, subject to legal validation. Plain German, empathetic, no misleading claims of recovery, endorsements or testimonials. Clearly label the current static prototype.
